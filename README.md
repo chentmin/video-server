@@ -1,3 +1,5 @@
+
+
 ## About
 ============
 
@@ -7,7 +9,7 @@ Can share videos and musics to users under the same LAN without transfering the 
 
 Can view the videos on html5 enabled mobile devices, such as iPhones and iPads. 
 
-It will find the current directory and sub directories for .mp4 and .mp3 files.
+It will find the current directory and sub directories for .mp4, .m4v, .mp3 and .m4a files.
 
 ## Installing
 
